@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marcelonarvaez19.github.io/paginas-web/sitemap.xml
